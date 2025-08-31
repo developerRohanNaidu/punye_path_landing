@@ -1,0 +1,20 @@
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import "../styles/globals.css";
+
+export const metadata = {
+  title: "Punya Path - Spiritual Travel App",
+  description: "Seamless Darshan. Sacred Journeys. Smarter Planning.",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body className="bg-gradient-to-b from-orange-500 to-orange-700 text-white">
+        <Navbar />
+        <main className="min-h-screen">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
+}

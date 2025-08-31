@@ -1,0 +1,12 @@
+export default function Goal() {
+  return (
+    <section className="max-w-4xl mx-auto px-6 py-16 text-center">
+      <h2 className="text-4xl font-bold mb-6">Our Goal</h2>
+      <p className="text-lg text-orange-100 leading-relaxed">
+        Punya Path aims to provide a safe, scam-free, AI-assisted darshan experience. 
+        We focus first on Nashik’s Maha Kumbh and then expand to cover all major Hindu 
+        pilgrimages across India.
+      </p>
+    </section>
+  );
+}
